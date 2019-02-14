@@ -8,4 +8,4 @@
 ![Profile list](https://i.imgur.com/NRGmc2Y.png)
 
 ## Profile edition
-![Profile edition](https://i.imgur.com/a7P56rf.png)
+![Profile edition](https://i.imgur.com/FCCsT2U.png)
